@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
 
-**A static misconfiguration scanner for AI-generated projects.** Point it at a Lovable / Bolt / v0 / Supabase-style codebase and it flags the eight mistakes that ship most often when an app is vibe-coded fast: missing or permissive Row Level Security, the `service_role` key leaking into the browser bundle, hardcoded API keys and secrets, world-readable storage buckets, webhook endpoints with no signature check, un-rate-limited auth routes, debug endpoints left on, and wildcard CORS. It runs offline, prints a severity-ranked report, emits `--json` for CI, and sets its exit code from a severity threshold so a pipeline can block a merge.
+**A static misconfiguration scanner for AI-generated projects.** Point it at a Lovable / Bolt / v0 / Supabase-style codebase and it flags the eight mistakes that ship most often when an app is vibe-coded fast: missing or permissive Row Level Security, the exposed Supabase `service_role` key in the browser bundle, hardcoded API keys and secrets, world-readable storage buckets, webhook endpoints with no signature check, un-rate-limited auth routes, debug endpoints left on, and wildcard CORS. It runs offline, prints a severity-ranked report, emits `--json` for CI, and sets its exit code from a severity threshold so a pipeline can block a merge.
 
 ## What it checks
 
